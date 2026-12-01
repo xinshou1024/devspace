@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101c2b">
+  <title>DevSpace · 我的开发空间</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <div class="ambient" aria-hidden="true"></div>
+  <header class="nav wrap">
+    <a class="brand" href="./"><span class="logo">&gt;_</span> DevSpace<span class="dot">.</span></a>
+    <div class="nav-right"><span class="version">PERSONAL LAB / 01</span><button id="theme" aria-label="切换浅色或深色主题" title="切换主题">☀</button></div>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <div class="intro">
+        <div class="status"><i></i> HELLO, WORLD!</div>
+        <p class="eyebrow">BUILD · LEARN · EXPLORE</p>
+        <h1>每一个想法，<br>都值得<span>上线。</span></h1>
+        <p class="desc">欢迎来到我的开发实验室。从第一行代码到第一次项目部署，让每一次探索都成为新的起点。</p>
+        <div class="actions"><a class="primary" href="#projects">探索开发空间 <span>↗</span></a><button class="secondary" id="copy">复制当前地址</button></div>
+        <p id="feedback" role="status"></p>
+      </div>
+      <div class="visual">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="terminal">
+          <div class="terminal-top"><span class="lights"><i></i><i></i><i></i></span><span>devspace — welcome</span><span>⌘</span></div>
+          <div class="terminal-body">
+            <p><b>root@devspace</b><em>:~$</em> echo "Hello, World!"</p>
+            <p class="output">Hello, World!</p>
+            <p><b>root@devspace</b><em>:~$</em> cat stack.txt</p>
+            <p class="output">Ubuntu 24.04<br>Nginx · HTML · CSS · JavaScript</p>
+            <p><b>root@devspace</b><em>:~$</em> <span class="cursor"></span></p>
+          </div>
+          <div class="terminal-foot"><span>DEVELOPMENT ENVIRONMENT</span><span>01 / LAB</span></div>
+        </div>
+        <div class="clock-card"><span>LOCAL TIME · 本地时间</span><strong id="clock">--:--:--</strong><small id="date">正在读取时间</small></div>
+      </div>
+    </section>
+    <section class="projects" id="projects">
+      <div class="section-title"><div><p class="eyebrow">THE WORKSPACE</p><h2>探索空间</h2></div><span>01 — 03 / LEARNING ROADMAP</span></div>
+      <div class="cards">
+        <article><div class="card-top"><span class="symbol">⌘</span><span>01</span></div><h3>服务器实验室</h3><p>探索 Linux、SSH、Nginx 与服务器配置，搭建自己的开发环境。</p><div class="tags"><span>Ubuntu</span><span>Nginx</span></div></article>
+        <article><div class="card-top"><span class="symbol">&lt;/&gt;</span><span>02</span></div><h3>前端作品集</h3><p>将灵感变成界面，让 HTML、CSS 和 JavaScript 创造更多可能。</p><div class="tags"><span>HTML</span><span>CSS</span><span>JS</span></div></article>
+        <article><div class="card-top"><span class="symbol">◇</span><span>03</span></div><h3>后端探索</h3><p>从 API 接口到数据库与容器化部署，逐步构建完整的应用。</p><div class="tags"><span>API</span><span>Docker</span></div></article>
+      </div>
+    </section>
+    <div class="loaded"><i></i><div><strong>欢迎页已成功加载</strong><p>这是静态页面加载提示，并非服务器实时健康监控。</p></div><span>HTTP / WEB</span></div>
+  </main>
+  <footer class="wrap"><span>© <span id="year"></span> DevSpace · 用代码记录成长</span><span>MADE FOR THE CURIOUS <b>✳</b></span></footer>
+</body>
+</html>
